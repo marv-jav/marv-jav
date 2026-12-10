@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0b1a3d&height=120&section=header&text=Tolu%20Ayoola&fontSize=40&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0b1a3d&height=120&section=header&text=Toluwanimi%20Ayoola&fontSize=40&fontColor=ffffff" />
 
   <p align="center">
     <b>Product Engineer | Mobile, Web & Backend</b>
