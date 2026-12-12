@@ -6,9 +6,9 @@
   </p>
 
   <p align="center">
-    <a href="https://YOURDOMAIN"><img src="https://img.shields.io/badge/Portfolio-3d6bff?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-    <a href="https://www.linkedin.com/in/REPLACE_ME"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-    <a href="mailto:hello@YOURDOMAIN"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+    <a href="https://toluayoola.site"><img src="https://img.shields.io/badge/Portfolio-3d6bff?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+    <a href="https://www.linkedin.com/in/toluayoola"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+    <a href="mailto:atoluwanimiayoola@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   </p>
 </div>
 
@@ -18,8 +18,8 @@
 
 I am a **Product Engineer** who takes ideas all the way to live products. Since 2020 I have grown from Java and Android into Kotlin, React Native, Next.js and Node, and I now design, build and ship across mobile, web and backend, including the admin tools and content pipelines behind a product.
 
-*  **Currently Building:** **MBBS**, an interactive fiction platform I built solo (24 stories, 100+ chapters, web and Android), and the mobile app and web platform at **Apate**, a verified-stays marketplace in Nigeria.
-*  **Track Record:** Set up Apate's first staging environment so releases are tested before they reach 200+ users, and shipped **Invox**, an invoicing product for freelancers and small businesses, to 30+ users.
+*  **Currently Building:** **MBBS**, an interactive fiction platform I built solo (24 stories, 100+ chapters, web and Android), and mobile and web work at **Apaté**, a verified-stays marketplace in Nigeria, alongside my role as a mobile engineer at **Oceangrsmith Technologies**.
+*  **Track Record:** Set up Apaté's first staging environment so releases are tested before they reach 200+ users, and shipped **Invox**, an invoicing product for freelancers and small businesses, to 30+ users.
 *  **Core Philosophy:** Protect the risky parts first (payments, state, releases), ship real products, then let user behavior steer what comes next.
 *  **Deepening Expertise:** Product management, through formal study and hands-on distribution experiments on my own products.
 
@@ -54,20 +54,20 @@ I am a **Product Engineer** who takes ideas all the way to live products. Since 
 | Product | What it is | Link |
 |---|---|---|
 | **MBBS** | Interactive fiction platform, built solo (web, Android, admin CMS, backend) | [readmbbs.com](https://readmbbs.com) |
-| **Apate** | Trust-first accommodation marketplace for Nigeria (mobile engineer) | [bookapate.com](https://bookapate.com) |
+| **Apaté** | Trust-first accommodation marketplace for Nigeria (mobile engineer) | [bookapate.com](https://bookapate.com) |
 | **QuickErrands** | Services and errands marketplace (mobile engineer) | [myquickerrands.com](https://www.myquickerrands.com/) |
 | **Invox** | Smart invoicing for freelancers and small businesses | [tryinvox.com](https://tryinvox.com) |
 | **Kredflow** | Loan decisioning software for microfinance banks (frontend) | [kredflowiq.com](https://www.kredflowiq.com/) |
 
-Source code for client and employer products is private. Case studies are on my [portfolio](https://YOURDOMAIN).
+Source code for client and employer products is private. Case studies are on my [portfolio](https://toluayoola.site).
 
 ---
 
 ### 📊 GitHub Engineering Metrics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=REPLACE_ME&theme=tokyonight" height="180px" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=REPLACE_ME&theme=tokyonight&hide_border=true" height="180px" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=marv-jav&theme=tokyonight" height="180px" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=marv-jav&theme=tokyonight&hide_border=true" height="180px" alt="GitHub Streak" />
 </p>
 
 ---
